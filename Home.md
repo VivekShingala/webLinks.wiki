@@ -2,3 +2,7 @@ Welcome to the webLinks wiki!
 
 
 [Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
+
+[OWASP Cheat Sheet Series](https://www.owasp.org/index.php/OWASP_Cheat_Sheet_Series#tab=Master_Cheat_Sheet)
+
+[PHP Security Checklist](https://github.com/sk89q/php-security-checklist)
