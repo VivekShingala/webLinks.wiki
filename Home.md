@@ -7,6 +7,6 @@ Welcome to the webLinks wiki!
 
 [PHP Security Checklist](https://github.com/sk89q/php-security-checklist)
 
-[Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also [PHP Tutorials by TechFlirt *IMP*](http://www.techflirt.com/tag/php/)
+[Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also very important [PHP Tutorials by TechFlirt](http://www.techflirt.com/tag/php/)
 
 [Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
