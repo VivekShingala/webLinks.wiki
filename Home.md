@@ -10,3 +10,5 @@ Welcome to the webLinks wiki!
 [Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also very important [PHP Tutorials by TechFlirt](http://www.techflirt.com/tag/php/)
 
 [Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
+
+[5 Fundamental differences between GIT & SVN](http://boxysystems.com/index.php/5-fundamental-differences-between-git-svn/)
