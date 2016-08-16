@@ -1,14 +1,20 @@
 Welcome to the webLinks wiki!
 
+### General
 
-[Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
+* [Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
+* [5 Fundamental differences between GIT & SVN](http://boxysystems.com/index.php/5-fundamental-differences-between-git-svn/)
 
-[OWASP Cheat Sheet Series](https://www.owasp.org/index.php/OWASP_Cheat_Sheet_Series#tab=Master_Cheat_Sheet)
+### PHP
 
-[PHP Security Checklist](https://github.com/sk89q/php-security-checklist)
+* [OWASP Cheat Sheet Series](https://www.owasp.org/index.php/OWASP_Cheat_Sheet_Series#tab=Master_Cheat_Sheet)
+* [PHP Security Checklist](https://github.com/sk89q/php-security-checklist)
+* [Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also very important [PHP Tutorials by TechFlirt](http://www.techflirt.com/tag/php/)
 
-[Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also very important [PHP Tutorials by TechFlirt](http://www.techflirt.com/tag/php/)
+### Magento
 
-[Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
+* [Magento Performance Ultimate Guide (MySQL, OPCache, Cache, CDN, Nginx)](https://firebearstudio.com/blog/magento-performance-ultimate-guide-mysql-opcache-cache-cdn-nginx.html)
 
-[5 Fundamental differences between GIT & SVN](http://boxysystems.com/index.php/5-fundamental-differences-between-git-svn/)
+### Angular
+
+* [Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
