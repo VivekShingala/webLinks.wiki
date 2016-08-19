@@ -14,6 +14,7 @@ Welcome to the webLinks wiki!
 ### Magento
 
 * [Magento Performance Ultimate Guide (MySQL, OPCache, Cache, CDN, Nginx)](https://firebearstudio.com/blog/magento-performance-ultimate-guide-mysql-opcache-cache-cdn-nginx.html)
+* [Magento Cache - confusion about Varnish, Redis, APC, Memcache](http://magento.stackexchange.com/a/48017)
 
 ### MEAN.io (mongoDB, Express.js, Angular.js, node.js)
 
