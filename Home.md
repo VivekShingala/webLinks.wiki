@@ -4,6 +4,7 @@ Welcome to the webLinks wiki!
 
 * [Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
 * [5 Fundamental differences between GIT & SVN](http://boxysystems.com/index.php/5-fundamental-differences-between-git-svn/)
+* [The Reactive Manifesto](http://www.reactivemanifesto.org/)
 
 ### PHP
 
