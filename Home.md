@@ -11,6 +11,7 @@ Welcome to the webLinks wiki!
 * [OWASP Cheat Sheet Series](https://www.owasp.org/index.php/OWASP_Cheat_Sheet_Series#tab=Master_Cheat_Sheet)
 * [PHP Security Checklist](https://github.com/sk89q/php-security-checklist)
 * [Abstract Classes and Interface in PHP](http://www.techflirt.com/tutorials/oop-in-php/abstract-classes-interface.html) also very important [PHP Tutorials by TechFlirt](http://www.techflirt.com/tag/php/)
+* [Working with PHPUnit and Selenium Webdriver](http://codeception.com/11-12-2013/working-with-phpunit-and-selenium-webdriver.html)
 
 ### Magento
 
