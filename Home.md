@@ -21,3 +21,7 @@ Welcome to the webLinks wiki!
 ### MEAN.io (mongoDB, Express.js, Angular.js, node.js)
 
 * [Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
+
+### WordPress
+
+* [Use WordPress WooCommerce as a Point of Sale](http://paperhedge.com/use-wordpress-woocommerce-as-a-point-of-sale-pos/)
