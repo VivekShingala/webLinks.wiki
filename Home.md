@@ -6,7 +6,7 @@ Welcome to the webLinks wiki!
 * [5 Fundamental differences between GIT & SVN](http://boxysystems.com/index.php/5-fundamental-differences-between-git-svn/)
 * [The Reactive Manifesto](http://www.reactivemanifesto.org/)
 * [Linux Performance Analysis in 60,000 Milliseconds](http://techblog.netflix.com/2015/11/linux-performance-analysis-in-60s.html)
-* [Dynamically load data on div scroll using php, mysql, jquery and ajax](http://www.iamrohit.in/dynamically-load-data-on-div-scroll-using-php-mysql-jquery-and-ajax/)
+* [Dynamically load data on div scroll using php, mysql, jquery and ajax (Lazy Loading)](http://www.iamrohit.in/dynamically-load-data-on-div-scroll-using-php-mysql-jquery-and-ajax/)
 
 ### PHP
 
