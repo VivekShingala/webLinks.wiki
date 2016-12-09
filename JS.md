@@ -1,3 +1,4 @@
+* [Angular vs. React - the tie breaker](https://www.airpair.com/angularjs/posts/angular-vs-react-the-tie-breaker)
 * [10 Best Tutorials To Learn AngularJS](http://www.hongkiat.com/blog/angularjs-tutorials-screencast/)
 * [Shaping up with Angular.js](https://www.codeschool.com/courses/shaping-up-with-angular-js)
 * [Where can I find online courses or tutorials about AngularJS?](https://www.quora.com/Where-can-I-find-online-courses-or-tutorials-about-AngularJS)
