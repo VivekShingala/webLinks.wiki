@@ -1,5 +1,7 @@
 Welcome to the webLinks wiki!
 
+>  Visit other pages from right side-bar for specified topics like [JS](https://github.com/VivekShingala/webLinks/wiki/JS), [PHP](https://github.com/VivekShingala/webLinks/wiki/PHP) etc.
+
 ### General
 
 * [Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
@@ -9,8 +11,6 @@ Welcome to the webLinks wiki!
 * [Dynamically load data on div scroll using php, mysql, jquery and ajax (Lazy Loading)](http://www.iamrohit.in/dynamically-load-data-on-div-scroll-using-php-mysql-jquery-and-ajax/)
 * [Moving to HTTPS with LetsEncrypt](https://ashleynolan.co.uk/blog/moving-to-https-with-letsencrypt)
 * [Writing CSS (and Sass) that doesn’t suck](https://ashleynolan.co.uk/blog/writing-css-and-sass-that-doesnt-suck)
-
->  Visit other pages from right side-bar for specified topics like [JS](https://github.com/VivekShingala/webLinks/wiki/JS), [PHP](https://github.com/VivekShingala/webLinks/wiki/PHP) etc.
 
 ***
 
