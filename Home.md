@@ -7,6 +7,7 @@ Welcome to the webLinks wiki!
 * [The Reactive Manifesto](http://www.reactivemanifesto.org/)
 * [Linux Performance Analysis in 60,000 Milliseconds](http://techblog.netflix.com/2015/11/linux-performance-analysis-in-60s.html)
 * [Dynamically load data on div scroll using php, mysql, jquery and ajax (Lazy Loading)](http://www.iamrohit.in/dynamically-load-data-on-div-scroll-using-php-mysql-jquery-and-ajax/)
+* [Moving to HTTPS with LetsEncrypt](https://ashleynolan.co.uk/blog/moving-to-https-with-letsencrypt)
 
 ### PHP
 
