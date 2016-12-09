@@ -10,7 +10,7 @@ Welcome to the webLinks wiki!
 * [Moving to HTTPS with LetsEncrypt](https://ashleynolan.co.uk/blog/moving-to-https-with-letsencrypt)
 * [Writing CSS (and Sass) that doesn’t suck](https://ashleynolan.co.uk/blog/writing-css-and-sass-that-doesnt-suck)
 
->  Visit other pages from right side-bar for specified topics like JS, PHP etc.
+>  Visit other pages from right side-bar for specified topics like [JS](https://github.com/VivekShingala/webLinks/wiki/JS), [PHP](https://github.com/VivekShingala/webLinks/wiki/PHP) etc.
 
 ***
 
