@@ -9,3 +9,6 @@
 ### Codepen backgrounds
 
 * [Aqua](http://codepen.io/FabioG/pen/QjLreK)
+* [Building](http://codepen.io/Mombasa/pen/NqMMLX)
+* [Pixel grid](http://codepen.io/rachsmith/pen/ZObMOP)
+* [Line packing](http://codepen.io/MAKIO135/pen/pymbPN)
