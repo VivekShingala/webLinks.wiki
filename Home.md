@@ -11,6 +11,7 @@ Welcome to the webLinks wiki!
 * [Dynamically load data on div scroll using php, mysql, jquery and ajax (Lazy Loading)](http://www.iamrohit.in/dynamically-load-data-on-div-scroll-using-php-mysql-jquery-and-ajax/)
 * [Moving to HTTPS with LetsEncrypt](https://ashleynolan.co.uk/blog/moving-to-https-with-letsencrypt)
 * [Writing CSS (and Sass) that doesn’t suck](https://ashleynolan.co.uk/blog/writing-css-and-sass-that-doesnt-suck)
+* [How to present a GitHub project for your resume](https://thehftguy.com/2016/10/24/heres-how-to-make-a-good-github-project-for-your-resume/)
 
 ***
 
