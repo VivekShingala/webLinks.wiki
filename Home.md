@@ -13,6 +13,7 @@ Welcome to the webLinks wiki!
 * [Writing CSS (and Sass) that doesn’t suck](https://ashleynolan.co.uk/blog/writing-css-and-sass-that-doesnt-suck)
 * [How to present a GitHub project for your resume](https://thehftguy.com/2016/10/24/heres-how-to-make-a-good-github-project-for-your-resume/)
 * [HAProxy vs nginx: Why you should NEVER use nginx for load balancing!](https://thehftguy.com/2016/10/03/haproxy-vs-nginx-why-you-should-never-use-nginx-for-load-balancing/)
+* [Listeners Playlist](http://lp.anzi.kr/?page=main)
 
 ***
 
