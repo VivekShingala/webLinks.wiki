@@ -27,3 +27,4 @@ Welcome to the webLinks wiki!
 
 * [Magento2 Certification Study Guides: M2 Professional Developer Certification - https://github.com/df2k2/m2cert](https://github.com/df2k2/m2cert)
 * [Preparation notes for Magento 2 Certified Professional Developer exam - https://github.com/magento-notes/magento2-exam-notes](https://github.com/magento-notes/magento2-exam-notes)
+* [Magento Certification Training (Private) - https://www.youtube.com/watch?v=IsGuIRxRliM&list=PLeRMecwNHoG54uXZdW6DypLe49hWcfKQm](https://www.youtube.com/watch?v=IsGuIRxRliM&list=PLeRMecwNHoG54uXZdW6DypLe49hWcfKQm)
