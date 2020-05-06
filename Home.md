@@ -2,6 +2,10 @@ Welcome to the webLinks wiki!
 
 >  Visit other pages from right side-bar for specified topics like [JS](https://github.com/VivekShingala/webLinks/wiki/JS), [PHP](https://github.com/VivekShingala/webLinks/wiki/PHP) etc.
 
+### Javascript
+
+* [Limit the number of simultaneous ajax requests](https://trungk18.com/experience/limit-the-number-of-simultaneous-ajax-requests/)
+
 ### General
 
 * [Security guide for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
