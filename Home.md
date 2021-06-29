@@ -36,3 +36,7 @@ Welcome to the webLinks wiki!
 ### Random Important Stuff
 
 * [Create magento 2 Patch](https://magento.stackexchange.com/a/315195/39520)
+
+### Magento Best Things
+
+* [Customizing Magento 2’s API with Bulk Product Imports Magento Product import using Laravel](https://www.magecloud.net/blog/customizing-magento-2s-api-with-bulk-product-imports/)
