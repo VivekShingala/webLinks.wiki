@@ -40,3 +40,4 @@ Welcome to the webLinks wiki!
 ### Magento Best Things
 
 * [Customizing Magento 2’s API with Bulk Product Imports Magento Product import using Laravel](https://www.magecloud.net/blog/customizing-magento-2s-api-with-bulk-product-imports/)
+* [aocneanu magento-product-sync](https://github.com/aocneanu/magento-product-sync)
