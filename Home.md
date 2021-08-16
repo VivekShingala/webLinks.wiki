@@ -42,6 +42,7 @@ Welcome to the webLinks wiki!
 * [Customizing Magento 2’s API with Bulk Product Imports Magento Product import using Laravel](https://www.magecloud.net/blog/customizing-magento-2s-api-with-bulk-product-imports/)
 * [aocneanu magento-product-sync](https://github.com/aocneanu/magento-product-sync)
 * [How to make a package for the Magento Marketplace in Magento 2](https://www.atwix.com/magento-2/how-to-make-a-package-for-marketplace-in-magento-2/)
+* [Creating a Magento 2 Composer Module](https://alankent.me/2014/08/03/creating-a-magento-2-composer-module/)
 
 ### Magento on Docker
 * [Warden Installing Magento2](https://docs.warden.dev/environments/magento2.html)
