@@ -43,6 +43,7 @@ Welcome to the webLinks wiki!
 * [aocneanu magento-product-sync](https://github.com/aocneanu/magento-product-sync)
 * [How to make a package for the Magento Marketplace in Magento 2](https://www.atwix.com/magento-2/how-to-make-a-package-for-marketplace-in-magento-2/)
 * [Creating a Magento 2 Composer Module](https://alankent.me/2014/08/03/creating-a-magento-2-composer-module/)
+* [Debate: Local composer development with Magento 2](https://www.yireo.com/blog/2019-05-10-local-composer-development-with-magento2)
 
 ### Magento on Docker
 * [Warden Installing Magento2](https://docs.warden.dev/environments/magento2.html)
