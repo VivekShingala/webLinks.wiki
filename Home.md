@@ -52,6 +52,7 @@ Welcome to the webLinks wiki!
 ### Magento 1 (Import/Export)
 * [Importing Products with the ImportExport Interface](https://www.integer-net.com/importing-products-with-the-import-export-interface/)
 * [FastSimpleImport - Array Adapter for Magento ImportExport](http://avstudnitz.github.io/AvS_FastSimpleImport/)
+* [Utilizing debug_backtrace() function for Magento debugging](https://blog.magepsycho.com/utilizing-debug_backtrace-function-for-magento-debugging/)
 
 ### Remote debugging with VS Code/PHPStorm
 * [Debugging with Remote SSH](https://github.com/xdebug/vscode-php-debug/issues/360)
