@@ -49,6 +49,9 @@ Welcome to the webLinks wiki!
 * [Warden Installing Magento2](https://docs.warden.dev/environments/magento2.html)
 * [How to setup a Magento 2 Development Environment with Docker](https://blog.devgenius.io/how-to-install-a-local-magento-2-environment-with-docker-5a698084c610)
 
+### Magento and xDebug
+* [How to debug Magento 2 code when using command lines?](https://magento.stackexchange.com/a/104880/39520)
+
 ### Magento 1 (Import/Export)
 * [Importing Products with the ImportExport Interface](https://www.integer-net.com/importing-products-with-the-import-export-interface/)
 * [FastSimpleImport - Array Adapter for Magento ImportExport](http://avstudnitz.github.io/AvS_FastSimpleImport/)
