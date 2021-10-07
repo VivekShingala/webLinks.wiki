@@ -51,7 +51,10 @@ Welcome to the webLinks wiki!
 
 ### Magento and xDebug
 * [How to debug Magento 2 code when using command lines?](https://magento.stackexchange.com/a/104880/39520)
+
+### Magento Private Repositories
 * [Handling private packages with Satis or Toran Proxy](https://github.com/pepe1518/magento2/blob/master/vendor/composer/composer/doc/articles/handling-private-packages-with-satis.md)
+* [Installing Private Magento Modules Using Our MageRepo Repository](https://learn.jetrails.com/article/installing-private-magento-modules-using-our-magerepo-repository#conclusion)
 
 ### Magento 1 (Import/Export)
 * [Importing Products with the ImportExport Interface](https://www.integer-net.com/importing-products-with-the-import-export-interface/)
