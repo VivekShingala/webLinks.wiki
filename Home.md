@@ -65,3 +65,6 @@ Welcome to the webLinks wiki!
 * [Debugging with Remote SSH](https://github.com/xdebug/vscode-php-debug/issues/360)
 * [VSCode remote debugging with Xdebug when using SSH connection to edit code](https://stackoverflow.com/a/57996717/5933990)
 * [How to Debug using Xdebug and PHPStorm from a Remote Server](https://www.agileana.com/blog/how-to-debug-from-a-remote-server-using-xdebug-and-phpstorm/)
+
+### Random Links
+* [Stopping Chrome from ignoring autocomplete=off](https://adamsilver.io/blog/stopping-chrome-from-ignoring-autocomplete-off/)
