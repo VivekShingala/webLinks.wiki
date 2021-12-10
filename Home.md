@@ -68,3 +68,8 @@ Welcome to the webLinks wiki!
 
 ### Random Links
 * [Stopping Chrome from ignoring autocomplete=off](https://adamsilver.io/blog/stopping-chrome-from-ignoring-autocomplete-off/)
+
+### WordPress Speed Optimization
+* [Mobile Speed Optimization In WordPress (2021 Guide): How To Improve Your Website’s Mobile Load Time And PageSpeed Scores](https://onlinemediamasters.com/mobile-wordpress-speed/)
+* [75 Slow WordPress Plugins That Impact PageSpeed + CPU](https://onlinemediamasters.com/slow-wordpress-plugins/)
+* [The Ideal WP Rocket Settings 2021 + Tips For Core Web Vitals, Cloudflare, CDNs, Fonts, Cumulative Layout Shift — Version 3.10](https://onlinemediamasters.com/wp-rocket-settings/)
