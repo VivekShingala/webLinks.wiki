@@ -73,3 +73,6 @@ Welcome to the webLinks wiki!
 * [Mobile Speed Optimization In WordPress (2021 Guide): How To Improve Your Website’s Mobile Load Time And PageSpeed Scores](https://onlinemediamasters.com/mobile-wordpress-speed/)
 * [75 Slow WordPress Plugins That Impact PageSpeed + CPU](https://onlinemediamasters.com/slow-wordpress-plugins/)
 * [The Ideal WP Rocket Settings 2021 + Tips For Core Web Vitals, Cloudflare, CDNs, Fonts, Cumulative Layout Shift — Version 3.10](https://onlinemediamasters.com/wp-rocket-settings/)
+
+### REACT
+* [Tao of React - Software Design, Architecture & Best Practices](https://alexkondov.com/tao-of-react/?ck_subscriber_id=1358442986)
