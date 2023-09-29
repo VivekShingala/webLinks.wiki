@@ -56,6 +56,13 @@ Welcome to the webLinks wiki!
 * [Handling private packages with Satis or Toran Proxy](https://github.com/pepe1518/magento2/blob/master/vendor/composer/composer/doc/articles/handling-private-packages-with-satis.md)
 * [Installing Private Magento Modules Using Our MageRepo Repository](https://learn.jetrails.com/article/installing-private-magento-modules-using-our-magerepo-repository#conclusion)
 
+### Magento 2: Layered Navigation
+* [Anatomy of Magento 2: Layered Navigation](https://gist.github.com/ProcessEight/b7c242a7177c455efbd076ca0cf06bef)
+* [Attribute is returned as aggregation in products query even if Use in Search Results Layered Navigation is set to no](https://github.com/magento/magento2/issues/33318)
+* [Magento 2 How to get Layered Navigation Data in GraphQL](https://devhooks.in/blog/magento-2-how-to-get-layered-nvigation-data-in-graphql)
+* [How to add swatch data in Layered navigation aggregations in graphql?](https://magento.stackexchange.com/a/321528)
+* [Magento 2 : How faceted data works for layered navigation?](https://magento.stackexchange.com/a/242353)
+
 ### Magento 1 (Import/Export)
 * [Importing Products with the ImportExport Interface](https://www.integer-net.com/importing-products-with-the-import-export-interface/)
 * [FastSimpleImport - Array Adapter for Magento ImportExport](http://avstudnitz.github.io/AvS_FastSimpleImport/)
