@@ -84,8 +84,12 @@ Welcome to the webLinks wiki!
 ### REACT
 * [Tao of React - Software Design, Architecture & Best Practices](https://alexkondov.com/tao-of-react/?ck_subscriber_id=1358442986)
 
-### AI
+# AI
 
-### Best YT Channels to follow
+## Best YT Channels to follow
 * [Cole Medin](https://www.youtube.com/@ColeMedin)
 * [Mark Kashef](https://www.youtube.com/@Mark_Kashef)
+
+## Prompt Engineering Links
+* [why you suck at prompt engineering (and how to fix it)](https://www.youtube.com/watch?v=3jxfk6nH5qk)
+* [Prompting AI Agent Systems - Complete Guide](https://gamma.app/docs/Prompting-AI-Agent-Systems-Complete-Guide-c8t4blr6yyhx25b?mode=present#card-dkhzm1fm3vpm9cu)
