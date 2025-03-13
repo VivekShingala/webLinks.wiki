@@ -83,3 +83,9 @@ Welcome to the webLinks wiki!
 
 ### REACT
 * [Tao of React - Software Design, Architecture & Best Practices](https://alexkondov.com/tao-of-react/?ck_subscriber_id=1358442986)
+
+### AI
+
+### Best YT Channels to follow
+* [Cole Medin](https://www.youtube.com/@ColeMedin)
+* [Mark Kashef](https://www.youtube.com/@Mark_Kashef)
