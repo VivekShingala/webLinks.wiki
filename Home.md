@@ -93,3 +93,4 @@ Welcome to the webLinks wiki!
 ## Prompt Engineering Links
 * [why you suck at prompt engineering (and how to fix it)](https://www.youtube.com/watch?v=3jxfk6nH5qk)
 * [Prompting AI Agent Systems - Complete Guide](https://gamma.app/docs/Prompting-AI-Agent-Systems-Complete-Guide-c8t4blr6yyhx25b?mode=present#card-dkhzm1fm3vpm9cu)
+* [Cobus Greyling](https://cobusgreyling.medium.com/)
