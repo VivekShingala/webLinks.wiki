@@ -91,6 +91,11 @@ Welcome to the webLinks wiki!
 * [Mark Kashef](https://www.youtube.com/@Mark_Kashef)
 * [AI Jason](https://www.youtube.com/@AIJasonZ)
 
+## Best YT Videos to Copy for my channel
+* [FREE AI Avatar Generator - Achieved Most Expressive And Realistic Results!](https://www.youtube.com/watch?v=yj3Pf7CS5OQ)
+* [AI Built A YouTube Channel That Runs on Autopilot!](https://www.youtube.com/watch?v=a4DndjvDSmE)
+* [Claude Designer is insane...Ultimate vibe coding UI workflow](https://www.youtube.com/watch?v=PLbwB5_HIdc)
+
 ## Prompt Engineering Links
 * [why you suck at prompt engineering (and how to fix it)](https://www.youtube.com/watch?v=3jxfk6nH5qk)
 * [Prompting AI Agent Systems - Complete Guide](https://gamma.app/docs/Prompting-AI-Agent-Systems-Complete-Guide-c8t4blr6yyhx25b?mode=present#card-dkhzm1fm3vpm9cu)
