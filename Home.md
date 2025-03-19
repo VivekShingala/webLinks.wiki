@@ -89,6 +89,7 @@ Welcome to the webLinks wiki!
 ## Best YT Channels to follow
 * [Cole Medin](https://www.youtube.com/@ColeMedin)
 * [Mark Kashef](https://www.youtube.com/@Mark_Kashef)
+* [AI Jason](https://www.youtube.com/@AIJasonZ)
 
 ## Prompt Engineering Links
 * [why you suck at prompt engineering (and how to fix it)](https://www.youtube.com/watch?v=3jxfk6nH5qk)
