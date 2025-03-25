@@ -90,6 +90,7 @@ Welcome to the webLinks wiki!
 * [Cole Medin](https://www.youtube.com/@ColeMedin)
 * [Mark Kashef](https://www.youtube.com/@Mark_Kashef)
 * [AI Jason](https://www.youtube.com/@AIJasonZ)
+* [Don Woodlock](https://www.youtube.com/@dwoodlock)
 
 ## Best YT Videos to Copy for my channel
 * [FREE AI Avatar Generator - Achieved Most Expressive And Realistic Results!](https://www.youtube.com/watch?v=yj3Pf7CS5OQ)
