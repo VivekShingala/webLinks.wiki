@@ -102,3 +102,8 @@ Welcome to the webLinks wiki!
 * [why you suck at prompt engineering (and how to fix it)](https://www.youtube.com/watch?v=3jxfk6nH5qk)
 * [Prompting AI Agent Systems - Complete Guide](https://gamma.app/docs/Prompting-AI-Agent-Systems-Complete-Guide-c8t4blr6yyhx25b?mode=present#card-dkhzm1fm3vpm9cu)
 * [Cobus Greyling](https://cobusgreyling.medium.com/)
+
+## VS Code (AI Coding Assistant)
+* [VS Code Agent Mode Just Changed Everything](https://www.youtube.com/watch?v=dutyOc_cAEU)
+* [Code 100x Faster with AI, Here's How (No Hype, FULL Process)](https://www.youtube.com/watch?v=SS5DYx6mPw8)
+* [This is Hands Down the BEST MCP Server for AI Coding Assistants](https://www.youtube.com/watch?v=G7gK8H6u7Rs)
