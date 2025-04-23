@@ -107,3 +107,6 @@ Welcome to the webLinks wiki!
 * [VS Code Agent Mode Just Changed Everything](https://www.youtube.com/watch?v=dutyOc_cAEU)
 * [Code 100x Faster with AI, Here's How (No Hype, FULL Process)](https://www.youtube.com/watch?v=SS5DYx6mPw8)
 * [This is Hands Down the BEST MCP Server for AI Coding Assistants](https://www.youtube.com/watch?v=G7gK8H6u7Rs)
+
+## AI Certifications
+* [IBM Certified watsonx AI Assistant Engineer v1 - Professional](https://www.ibm.com/training/certification/ibm-certified-watsonx-ai-assistant-engineer-v1-professional-C9006900)
