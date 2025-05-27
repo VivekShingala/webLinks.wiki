@@ -110,3 +110,6 @@ Welcome to the webLinks wiki!
 
 ## AI Certifications
 * [IBM Certified watsonx AI Assistant Engineer v1 - Professional](https://www.ibm.com/training/certification/ibm-certified-watsonx-ai-assistant-engineer-v1-professional-C9006900)
+
+## AI Resources
+* [Wind Growth - 3 powerful n8n automation systems](https://www.windgrowth.com/free-resources-portal)
