@@ -113,3 +113,6 @@ Welcome to the webLinks wiki!
 
 ## AI Resources
 * [Wind Growth - 3 powerful n8n automation systems](https://www.windgrowth.com/free-resources-portal)
+
+## AI Powered Marketing
+* [STOP Wasting Time. Start Using AI to Scale Your Marketing Faster Than Ever!](https://go.digitalmarketer.com/ai-powered-marketer?ref_source=ai-gpt)
